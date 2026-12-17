@@ -9,7 +9,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "zope.site"
-version = "6.1"
+version = "6.2.dev0"
 description = "Local registries for zope component architecture"
 license = "ZPL-2.1"
 classifiers = [
